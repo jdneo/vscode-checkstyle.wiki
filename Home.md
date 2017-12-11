@@ -1,1 +1,1 @@
-Welcome to the vscode-checkstyle wiki! This is an extension 
+Welcome to the vscode-checkstyle wiki!
