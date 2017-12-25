@@ -1,0 +1,50 @@
+## Can set checkstyle version
+1. Open command palatte
+2. Find and select ```Checkstyle: Set the Checkstyle version or specify *.jar file path of the checkstyle jar```
+3. Verify:
+    a. Can download checkstyle jar if choosing ```enter a version number```
+    b. Can show download progress at the left-bottom corner of the window
+    c. Can show hint if the version number is invalid
+    d. Can set with the existing version in local if choosing the version number in the list
+    e. Can set with the existing checkstyle jar in local if choosing ```browse for jar```
+    f. The Checkstyle can work properly after the version is set correctly.
+
+## Can set checkstyle configuration
+1. Open command palatte
+2. Find and select ```Checkstyle: Set Checkstyle configuration file```
+3. Verify:
+    a. Can work if choosing ```google_checks```
+    b. Can work if choosing ```sun_checks```
+    c. Can set with the existing checkstyle configuration file if choosing ```Browse```
+    d. Can work if given a customized configuration file
+
+## Can turn on/off autocheck
+1. Open command palatte
+2. Find and select ```Checkstyle: Turn on/off checking code with Checkstyle automatically```
+3. Verify:
+    a. Will autocheck if turning on (when save or open a java file)
+    b. Won't autocheck if turnning off
+
+## Can set Checkstyle property
+1. Set the configuration file which needs property
+2. (Optional) Create a property file according to the configuration file
+3. Open command palatte
+4. Find and select ```Checkstyle: Set Checkstyle properties file```
+5. Verify: 
+    a. If the checkstyle can work properly
+
+## Can trigger checkstyle through command
+1. Make sure the autocheck is off
+2. open a Java file
+3. Open command palatte
+4. Find and select ```Checkstyle: Check code with Checkstyle```
+5. Verify: 
+    a. If the checkstyle can work properly
+
+## Status Bar
+1. Open a Java file
+2. Verify:
+    a. Checkstyle status icon will show at the right-bottom corner
+    b. A check icon will show if no checkstyle error is found
+    c. An alert triangle icon will show if there is(are) checkstyle error(s)
+    d. a pencil icon will show if the file has been edited or has not been checked
