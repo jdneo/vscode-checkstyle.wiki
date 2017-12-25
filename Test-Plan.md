@@ -2,12 +2,12 @@
 1. Open command palatte
 2. Find and select ```Checkstyle: Set the Checkstyle version or specify *.jar file path of the checkstyle jar```
 3. Verify:
-    a. Can download checkstyle jar if choosing ```enter a version number```
-    b. Can show download progress at the left-bottom corner of the window
-    c. Can show hint if the version number is invalid
-    d. Can set with the existing version in local if choosing the version number in the list
-    e. Can set with the existing checkstyle jar in local if choosing ```browse for jar```
-    f. The Checkstyle can work properly after the version is set correctly.
+    1. Can download checkstyle jar if choosing ```enter a version number```
+    2. Can show download progress at the left-bottom corner of the window
+    3. Can show hint if the version number is invalid
+    4. Can set with the existing version in local if choosing the version number in the list
+    5. Can set with the existing checkstyle jar in local if choosing ```browse for jar```
+    6. The Checkstyle can work properly after the version is set correctly.
 
 ## Can set checkstyle configuration
 1. Open command palatte
@@ -22,8 +22,8 @@
 1. Open command palatte
 2. Find and select ```Checkstyle: Turn on/off checking code with Checkstyle automatically```
 3. Verify:
-    a. Will autocheck if turning on (when save or open a java file)
-    b. Won't autocheck if turnning off
+    1. Will autocheck if turning on (when save or open a java file)
+    2. Won't autocheck if turnning off
 
 ## Can set Checkstyle property
 1. Set the configuration file which needs property
@@ -31,7 +31,7 @@
 3. Open command palatte
 4. Find and select ```Checkstyle: Set Checkstyle properties file```
 5. Verify: 
-    a. If the checkstyle can work properly
+    1. If the checkstyle can work properly
 
 ## Can trigger checkstyle through command
 1. Make sure the autocheck is off
@@ -39,12 +39,12 @@
 3. Open command palatte
 4. Find and select ```Checkstyle: Check code with Checkstyle```
 5. Verify: 
-    a. If the checkstyle can work properly
+    1. If the checkstyle can work properly
 
 ## Status Bar
 1. Open a Java file
 2. Verify:
-    a. Checkstyle status icon will show at the right-bottom corner
-    b. A check icon will show if no checkstyle error is found
-    c. An alert triangle icon will show if there is(are) checkstyle error(s)
-    d. a pencil icon will show if the file has been edited or has not been checked
+    1. Checkstyle status icon will show at the right-bottom corner
+    2. A check icon will show if no checkstyle error is found
+    3. An alert triangle icon will show if there is(are) checkstyle error(s)
+    4. a pencil icon will show if the file has been edited or has not been checked
