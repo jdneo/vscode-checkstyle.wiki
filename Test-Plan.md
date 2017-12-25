@@ -3,6 +3,7 @@
 2. Find and select ```Checkstyle: Set the Checkstyle version or specify *.jar file path of the checkstyle jar```
 3. Verify:
     1. Can download checkstyle jar if choosing ```enter a version number```
+    2. Can show validation hint when entering version number
     2. Can show download progress at the left-bottom corner of the window
     3. Can show hint if the version number is invalid
     4. Can set with the existing version in local if choosing the version number in the list
