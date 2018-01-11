@@ -14,10 +14,11 @@
 1. Open command palatte
 2. Find and select ```Checkstyle: Set Checkstyle configuration file```
 3. Verify:
-    a. Can work if choosing ```google_checks```
-    b. Can work if choosing ```sun_checks```
-    c. Can set with the existing checkstyle configuration file if choosing ```Browse```
-    d. Can work if given a customized configuration file
+    1. Can work if choosing ```google_checks```
+    2. Can work if choosing ```sun_checks```
+    3. Can set with the existing checkstyle configuration file if choosing ```Browse```
+    4. Can work if given a customized configuration file
+    5. Can auto generate a property file which contains the keys in the configuration file
 
 ## Can turn on/off autocheck
 1. Open command palatte
