@@ -50,3 +50,5 @@
     2. A check icon will show if no checkstyle error is found
     3. An alert triangle icon will show if there is(are) checkstyle error(s)
     4. a pencil icon will show if the file has been edited or has not been checked
+
+## Telemetry goes to prod
