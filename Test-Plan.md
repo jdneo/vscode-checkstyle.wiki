@@ -18,7 +18,7 @@
     2. Can work if choosing ```sun_checks```
     3. Can set with the existing checkstyle configuration file if choosing ```Browse```
     4. Can work if given a customized configuration file
-    5. Can auto generate a property file when the configuration file contains properties
+    5. Can auto generate a property file when the configuration file contains properties, if the property has default value, skip it.
 
 ## Can turn on/off autocheck
 1. Open command palatte
