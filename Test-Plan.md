@@ -3,6 +3,7 @@
 2. Find and select ```Checkstyle: Set the Checkstyle version or specify *.jar file path of the checkstyle jar```
 3. Verify:
     1. Can download checkstyle jar if choosing ```enter a version number```
+    2. If download fails, user can click a button to open the download page
     2. Can show validation hint when entering version number
     2. Can show download progress at the left-bottom corner of the window
     3. Can show hint if the version number is invalid
@@ -48,7 +49,8 @@
 2. Verify:
     1. Checkstyle status icon will show at the right-bottom corner
     2. A check icon will show if no checkstyle error is found
-    3. An alert triangle icon will show if there is(are) checkstyle error(s)
-    4. a pencil icon will show if the file has been edited or has not been checked
+    3. A bug icon will show if there is(are) checkstyle error(s)
+    4. A warning icon will show if error occurs in language server
+    5. a pencil icon will show if the file has been edited or has not been checked
 
 ## Telemetry goes to prod
