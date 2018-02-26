@@ -7,6 +7,7 @@
     2. Can show validation hint when entering version number
     2. Can show download progress at the left-bottom corner of the window
     3. Can show hint if the version number is invalid
+    4. Can disable the the invalid version number warning showing again
     4. Can set with the existing version in local if choosing the version number in the list
     5. Can set with the existing checkstyle jar in local if choosing ```browse for jar```
     6. The Checkstyle can work properly after the version is set correctly.
