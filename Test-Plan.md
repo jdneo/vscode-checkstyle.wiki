@@ -1,6 +1,6 @@
 ## Can set checkstyle version
 1. Open command palatte
-2. Find and select ```Checkstyle: Set the Checkstyle version or specify *.jar file path of the checkstyle jar```
+2. Find and select ```Checkstyle: Set Version```
 3. Verify:
     1. Can download checkstyle jar if choosing ```enter a version number```
     2. If download fails, user can click a button to open the download page
@@ -14,7 +14,7 @@
 
 ## Can set checkstyle configuration
 1. Open command palatte
-2. Find and select ```Checkstyle: Set Checkstyle configuration file```
+2. Find and select ```Checkstyle: Set Configuration```
 3. Verify:
     1. Can work if choosing ```google_checks```
     2. Can work if choosing ```sun_checks```
@@ -24,7 +24,7 @@
 
 ## Can turn on/off autocheck
 1. Open command palatte
-2. Find and select ```Checkstyle: Turn on/off checking code with Checkstyle automatically```
+2. Find and select ```Checkstyle: Switch Automatic Checking```
 3. Verify:
     1. Will autocheck if turning on (when save or open a java file)
     2. Won't autocheck if turnning off
@@ -33,7 +33,7 @@
 1. Set the configuration file which needs property
 2. (Optional) Create a property file according to the configuration file
 3. Open command palatte
-4. Find and select ```Checkstyle: Set Checkstyle properties file```
+4. Find and select ```Checkstyle: Set Properties```
 5. Verify: 
     1. If the checkstyle can work properly
 
@@ -41,7 +41,7 @@
 1. Make sure the autocheck is off
 2. open a Java file
 3. Open command palatte
-4. Find and select ```Checkstyle: Check code with Checkstyle```
+4. Find and select ```Checkstyle: Check Code```
 5. Verify: 
     1. If the checkstyle can work properly
 
