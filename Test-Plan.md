@@ -49,9 +49,9 @@
 1. Open a Java file
 2. Verify:
     1. Checkstyle status icon will show at the right-bottom corner
-    2. A check icon will show if no checkstyle error is found
-    3. A bug icon will show if there is(are) checkstyle error(s)
-    4. A warning icon will show if error occurs in language server
-    5. a pencil icon will show if the file has been edited or has not been checked
+    2. A check icon will show if no checkstyle error is found, click it will open the output channel.
+    3. A bug icon will show if there is(are) checkstyle error(s), click it will open the output channel.
+    4. A warning icon will show if error occurs in language server, click it will open the output channel.
+    5. a pencil icon will show if the file has been edited or has not been checked, click it will trigger the command check code with Checkstyle
 
 ## Telemetry goes to prod
