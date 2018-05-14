@@ -37,13 +37,19 @@
 5. Verify: 
     1. If the checkstyle can work properly
 
-## Can trigger checkstyle through command
+## Can trigger check code with checkstyle
 1. Make sure the autocheck is off
-2. open a Java file
-3. Open command palatte
-4. Find and select ```Checkstyle: Check Code```
-5. Verify: 
-    1. If the checkstyle can work properly
+2. Open a Java file
+3. Verify the Checkstyle can work properly by triggering `Check Code` through Command Palatte.
+4. Verify the Checkstyle can work properly by triggering `Check Code` through File Explroer.
+4. Verify the Checkstyle can work properly by triggering `Check Code` through Editor.
+
+## Can trigger clean checkstyle violation
+1. Make sure the autocheck is off
+2. Open a Java file
+3. Verify the Checkstyle can work properly by triggering `Clean Checkstyle Violation` through Command Palatte.
+4. Verify the Checkstyle can work properly by triggering `Clean Checkstyle Violation` through File Explroer.
+4. Verify the Checkstyle can work properly by triggering `Clean Checkstyle Violation` through Editor.
 
 ## Status Bar
 1. Open a Java file
