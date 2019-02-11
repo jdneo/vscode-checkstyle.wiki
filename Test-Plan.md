@@ -1,63 +1,55 @@
-## Can set checkstyle version
-1. Open command palatte
-2. Find and select ```Checkstyle: Set Version```
-3. Verify:
-    1. Can download checkstyle jar if choosing ```enter a version number```
-    2. If download fails, user can click a button to open the download page
-    2. Can show validation hint when entering version number
-    2. Can show download progress at the left-bottom corner of the window
-    3. Can show hint if the version number is invalid
-    4. Can disable the invalid version number warning showing again
-    5. Can set with the existing version in local if choosing the version number in the list
-    6. Can set with the existing checkstyle jar in local if choosing ```browse for jar```
-    7. The Checkstyle can work properly after the version is set correctly.
+## Basic
+- The version of the extension is correct
+- The content of the `Details` page and the `Changelog` page is correct
+- The extension will be activated if the user opens a `*.java` file or triggers any of the extension's command
 
-## Can set checkstyle configuration
-1. Open command palatte
-2. Find and select ```Checkstyle: Set Configuration```
-3. Verify:
-    1. Can work if choosing ```google_checks```
-    2. Can work if choosing ```sun_checks```
-    3. Can set with the existing checkstyle configuration file if choosing ```Browse```
-    4. Can work if given a customized configuration file
-    5. Can auto generate a property file when the configuration file contains properties, if the property has default value, skip it.
+## Set Checkstyle configuration
+- Can set the Checkstyle configuration file in the file explorer by:
+  - Right-click an `*.xml` file.
+  - Select `Set the Checkstyle Configuration File`
+  > Note: The menu item `Set the Checkstyle Configuration File` will not appear if the selected file is not an `*.xml` file
 
-## Can turn on/off autocheck
-1. Open command palatte
-2. Find and select ```Checkstyle: Switch Automatic Checking```
-3. Verify:
-    1. Will autocheck if turning on (when save or open a java file)
-    2. Won't autocheck if turnning off
+- Can set the Checkstyle configuration file through the VS Code command `Checkstyle: Set the Checkstyle Configuration File`
+  - Select `Browse...` will open the file browser which can only select a single `*.xml` file.
+  - Select `Google's Style` or `Sun's Style` will use the embeded [Google style](https://checkstyle.org/google_style.html) or [Sun style](https://checkstyle.org/sun_style.html)
+ 
+- After setting the configuration file correctly, a notification will pop up saying success
+- The setting will be saved to:
+  - Workspace folder setting if there is(are) workspace folder(s) available
+  - Golbal setting if there is not workspace folder available
 
-## Can set Checkstyle property
-1. Set the configuration file which needs property
-2. (Optional) Create a property file according to the configuration file
-3. Open command palatte
-4. Find and select ```Checkstyle: Set Properties```
-5. Verify: 
-    1. If the checkstyle can work properly
+## Check Code with Checkstyle
+- By default, the setting `java.checkstyle.autocheck` is `true`, which means the current active file (if it is a Java file) will be checked once:
+  - The extension is activated
+  - The file is opened in editor
+  - The file is saved in editor
+- If `java.checkstyle.autocheck` is set to `false`, only trigger the VS Code command: `Checkstyle: Check Code with Checkstyle` will let the extension to check the code.
+- If the configuration file is not set, the extension will print related logs in the extension's output channel: `Checkstyle`
 
-## Can trigger check code with checkstyle
-1. Make sure the autocheck is off
-2. Open a Java file
-3. Verify the Checkstyle can work properly by triggering `Check Code` through Command Palatte.
-4. Verify the Checkstyle can work properly by triggering `Check Code` through File Explroer.
-4. Verify the Checkstyle can work properly by triggering `Check Code` through Editor.
-
-## Can trigger clean checkstyle violation
-1. Make sure the autocheck is off
-2. Open a Java file
-3. Verify the Checkstyle can work properly by triggering `Clean Checkstyle Violation` through Command Palatte.
-4. Verify the Checkstyle can work properly by triggering `Clean Checkstyle Violation` through File Explroer.
-4. Verify the Checkstyle can work properly by triggering `Clean Checkstyle Violation` through Editor.
-
-## Status Bar
-1. Open a Java file
-2. Verify:
-    1. Checkstyle status icon will show at the right-bottom corner
-    2. A check icon will show if no checkstyle error is found, click it will open the output channel.
-    3. A bug icon will show if there is(are) checkstyle error(s), click it will open the output channel.
-    4. A warning icon will show if error occurs in language server, click it will open the output channel.
-    5. a pencil icon will show if the file has been edited or has not been checked, click it will trigger the command check code with Checkstyle
-
-## Telemetry goes to prod
+## Quick Fix
+- The extension provides quick fixes for the following Checkstyle violations:
+  - Blocks
+    - [NeedBraces](https://checkstyle.org/config_blocks.html#NeedBraces)
+    - [AvoidNestedBlocks](https://checkstyle.org/config_blocks.html#AvoidNestedBlocks)
+  - Coding
+    - [DefaultComesLast](https://checkstyle.org/config_coding.html#DefaultComesLast)
+    - [FinalLocalVariable](https://checkstyle.org/config_coding.html#FinalLocalVariable)
+    - [EmptyStatement](https://checkstyle.org/config_coding.html#EmptyStatement)
+    - [MissingSwitchDefault](https://checkstyle.org/config_coding.html#MissingSwitchDefault)
+    - [ExplicitInitialization](https://checkstyle.org/config_coding.html#ExplicitInitialization)
+    - [RequireThis](https://checkstyle.org/config_coding.html#RequireThis)
+    - [SimplifyBooleanReturn](https://checkstyle.org/config_coding.html#SimplifyBooleanReturn)
+    - [StringLiteralEquality](https://checkstyle.org/config_coding.html#StringLiteralEquality)
+  - Design
+    - [DesignForExtension](https://checkstyle.org/config_design.html#DesignForExtension)
+    - [FinalClass](https://checkstyle.org/config_design.html#FinalClass)
+  - Modifier
+    - [ModifierOrder](https://checkstyle.org/config_modifier.html#ModifierOrder)
+    - [RedundantModifier](https://checkstyle.org/config_modifier.html#RedundantModifier)
+  - Misc
+    - [FinalParameters](https://checkstyle.org/config_misc.html#FinalParameters)
+    - [UncommentedMain](https://checkstyle.org/config_misc.html#UncommentedMain)
+    - [UpperEll](https://checkstyle.org/config_misc.html#UpperEll)
+    - [ArrayTypeStyle](https://checkstyle.org/config_misc.html#ArrayTypeStyle)
+- Can correct the code if user click the `Code Action` for the above quick fixes
+- Errors should disappear after user applying the quick fixes and saving the file
