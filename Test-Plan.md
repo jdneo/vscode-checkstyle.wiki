@@ -53,3 +53,6 @@
     - [ArrayTypeStyle](https://checkstyle.org/config_misc.html#ArrayTypeStyle)
 - Can correct the code if user click the `Code Action` for the above quick fixes
 - Errors should disappear after user applying the quick fixes and saving the file
+
+## Output Channel
+- The extension's output channel should show logs if any unexpected errors happen, for example, invalid Checkstyle configuration file is set.
