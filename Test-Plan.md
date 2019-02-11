@@ -63,5 +63,5 @@
 ## Output Channel
 - The extension's output channel should show logs if any unexpected errors happen, for example, invalid Checkstyle configuration file is set.
 
-## BI
+## BI (For Endgame)
 - Telemetry goes to `Prod`
