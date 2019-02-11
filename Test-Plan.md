@@ -56,7 +56,7 @@
 
 ## [Extension settings](https://github.com/jdneo/vscode-checkstyle#settings)
 - Can expand additional properties by setting the `java.checkstyle.properties`
-- ${workspaceFolder} should be resolved correctly in:
+- `${workspaceFolder}` should be resolved correctly in:
   - `java.checkstyle.configuration`
   - `java.checkstyle.properties`
 
