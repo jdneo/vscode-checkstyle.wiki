@@ -16,13 +16,13 @@
 - After setting the configuration file correctly, a notification will pop up saying success
 - The setting will be saved to:
   - Workspace folder setting if there is(are) workspace folder(s) available
-  - Golbal setting if there is not workspace folder available
+  - Global setting if there is no workspace folder available
 
 ## Check Code with Checkstyle
-- By default, the setting `java.checkstyle.autocheck` is `true`, which means the current active file (if it is a Java file) will be checked once:
+- By default, the setting `java.checkstyle.autocheck` is `true`, which means the currently active file (if it is a Java file) will be checked once:
   - The extension is activated
-  - The file is opened in editor
-  - The file is saved in editor
+  - The file is opened in the editor
+  - The file is saved in the editor
 - If `java.checkstyle.autocheck` is set to `false`, only trigger the VS Code command: `Checkstyle: Check Code with Checkstyle` will let the extension to check the code.
 - If the configuration file is not set, the extension will print related logs in the extension's output channel: `Checkstyle`
 
@@ -53,6 +53,12 @@
     - [ArrayTypeStyle](https://checkstyle.org/config_misc.html#ArrayTypeStyle)
 - Can correct the code if user click the `Code Action` for the above quick fixes
 - Errors should disappear after user applying the quick fixes and saving the file
+
+## [Extension settings](https://github.com/jdneo/vscode-checkstyle#settings)
+- Can expand additional properties by setting the `java.checkstyle.properties`
+- ${workspaceFolder} should be resolved correctly in:
+  - `java.checkstyle.configuration`
+  - `java.checkstyle.properties`
 
 ## Output Channel
 - The extension's output channel should show logs if any unexpected errors happen, for example, invalid Checkstyle configuration file is set.
