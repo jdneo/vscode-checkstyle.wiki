@@ -14,7 +14,7 @@
   - Select `Browse...` will open the file browser which can only select a single `*.xml` file.
   - Select `Google's Style` or `Sun's Style` will use the embeded [Google style](https://checkstyle.org/google_style.html) or [Sun style](https://checkstyle.org/sun_style.html)
 
-- Can set the Checkstyle configuration file by manually editing the workspace folder setting `java.checkstyle.configuration`. A configuration file via HTTP url could be provided this way.
+- Can set the Checkstyle configuration file by manually editing the workspace folder setting `java.checkstyle.configuration`. A configuration file via HTTP url could be provided this way. (e.g. https://raw.githubusercontent.com/checkstyle/checkstyle/checkstyle-8.18/src/main/resources/google_checks.xml)
 
 - After setting the configuration file correctly, a notification will pop up saying success
 
