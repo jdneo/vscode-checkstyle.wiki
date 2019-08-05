@@ -7,24 +7,42 @@
 - Can set the Checkstyle configuration file in the file explorer by:
   - Right-click an `*.xml` file.
   - Select `Set the Checkstyle Configuration File`
-  > Note: The menu item `Set the Checkstyle Configuration File` will not appear if the selected file is not an `*.xml` file
+  
+> Note: The menu item `Set the Checkstyle Configuration File` will not appear if the selected file is not an `*.xml` file
 
 - Can set the Checkstyle configuration file through the VS Code command `Checkstyle: Set the Checkstyle Configuration File`
   - Select `Browse...` will open the file browser which can only select a single `*.xml` file.
   - Select `Google's Style` or `Sun's Style` will use the embeded [Google style](https://checkstyle.org/google_style.html) or [Sun style](https://checkstyle.org/sun_style.html)
- 
+
+- Can set the Checkstyle configuration file by manually editing the workspace folder setting `java.checkstyle.configuration`. A configuration file via HTTP url could be provided this way.
+
 - After setting the configuration file correctly, a notification will pop up saying success
+
 - The setting will be saved to:
   - Workspace folder setting if there is(are) workspace folder(s) available
   - Global setting if there is no workspace folder available
+  
+- Each time the `java.checkstyle.configuration` or `java.checkstyle.properties` setting changed, a synchronization with checkstyle java server will be performed:
+
+  * If the configuration file is not set, the check code functionality is disabled, all checkstyle file diagnostics in problem panel is cleared.
+  * If successful, the check code functionality will start to work according to the configuration specified by the client, and all checkstyle file diagnostics in the problem panel is refreshed according to the new configuration.
+  * If error occurs during syncing (e.g. a config file with wrong format is provided), the check code functionality is disabled, all checkstyle file diagnostics in problem panel is cleared.
 
 ## Check Code with Checkstyle
-- By default, the setting `java.checkstyle.autocheck` is `true`, which means the currently active file (if it is a Java file) will be checked once:
-  - The extension is activated
-  - The file is opened in the editor
-  - The file is saved in the editor
-- If `java.checkstyle.autocheck` is set to `false`, only trigger the VS Code command: `Checkstyle: Check Code with Checkstyle` will let the extension to check the code.
-- If the configuration file is not set, the extension will print related logs in the extension's output channel: `Checkstyle`
+- Can manually check active document, a single file, or a batch of files in a folder:
+  *  Execute `Check Code with Checkstyle` in the command palette, then the active document (if it is a java file) gets checked.
+  * Right click a java file, selecting `Check Code with Checkstyle` makes the file get checked.
+  * Right click a folder, selecting `Check Code with Checkstyle` searches all the java files in the folder recursively, then batch check all the found java files.
+
+- The status bar will show bug sign if any of the file has problem diagnostics related to checkstyle.
+
+- By default, the setting `java.checkstyle.autocheck` is `true`, which means the live-linting mode is enabled, where all the opening text documents get listened and automatically checked:
+  * Opening a java file makes it get checked.
+  * Changing a java file makes its diagnostics get refreshed once the content stops changing.
+
+- If `java.checkstyle.autocheck` is set to `false`, the extension can only trigger the check manually.
+
+- If the configuration file is not set, the check code functionality is totally disabled and will not perform any check.
 
 ## Quick Fix
 - The extension provides quick fixes for the following Checkstyle violations:
