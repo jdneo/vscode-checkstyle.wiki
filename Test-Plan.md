@@ -9,8 +9,9 @@
   - Select `Set the Checkstyle Configuration File`
   
 > Note: The menu item `Set the Checkstyle Configuration File` will not appear if the selected file is not an `*.xml` file
-
 - Can set the Checkstyle configuration file through the VS Code command `Checkstyle: Set the Checkstyle Configuration File`
+  - Can list all the potential Checkstyle configuration files in the workspace.
+  - Select `Use URL` will open a input box to let the user write HTTP URL
   - Select `Browse...` will open the file browser which can only select a single `*.xml` file.
   - Select `Google's Style` or `Sun's Style` will use the embeded [Google style](https://checkstyle.org/google_style.html) or [Sun style](https://checkstyle.org/sun_style.html)
 
@@ -34,7 +35,7 @@
   * Right click a java file, selecting `Check Code with Checkstyle` makes the file get checked.
   * Right click a folder, selecting `Check Code with Checkstyle` searches all the java files in the folder recursively, then batch check all the found java files.
 
-- The status bar will show bug sign if any of the file has problem diagnostics related to checkstyle.
+- The status bar will show bug sign if any of the file has problem diagnostics related to checkstyle. Clicking the bug sign will open the problem panel.
 
 - By default, the setting `java.checkstyle.autocheck` is `true`, which means the live-linting mode is enabled, where all the opening text documents get listened and automatically checked:
   * Opening a java file makes it get checked.
