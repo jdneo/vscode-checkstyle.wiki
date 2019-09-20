@@ -3,7 +3,7 @@
 - The content of the `Details` page and the `Changelog` page is correct
 - The extension will be activated if the user opens a `*.java` file or triggers any of the extension's command
 
-## Set Checkstyle configuration
+## Set Checkstyle Configuration
 - Can set the Checkstyle configuration file in the file explorer by:
   - Right-click an `*.xml` file.
   - Select `Set the Checkstyle Configuration File`
@@ -28,6 +28,23 @@
   * If the configuration file is not set, the check code functionality is disabled, all checkstyle file diagnostics in problem panel is cleared.
   * If successful, the check code functionality will start to work according to the configuration specified by the client, and all checkstyle file diagnostics in the problem panel is refreshed according to the new configuration.
   * If error occurs during syncing (e.g. a config file with wrong format is provided), the check code functionality is disabled, all checkstyle file diagnostics in problem panel is cleared.
+
+## Set Checkstyle Version
+- Can Select the Checkstyle version by manually editing the workspace folder setting `java.checkstyle.version`, or through VS Code command `Checkstyle: Set the Checkstyle Version`:
+  - Can list the built-in version provided by extension.
+  - Can list all the downloaded version.
+  - Can list the latest version, and it will be put at first. If there's network issue, latest version will not be specified.
+  - Current used version will be appended with a checked(√) icon.
+  - Select `All supported version` will open a list showing all the versions supported by extension. If there's network issue, a list with an only item `Network error` will be shown.
+
+- After a version is selected, it will be ensured to exist on the disk, i.e. if the specifed version does not exist, it will be downloaded.
+  - If a version is downloaded, it will be added to the list as `downloaded` in command `Checkstyle: Set the Checkstyle Version`.
+  - Downloaded version is saved to `%APPDATA%/Code/User/globalStorage/shengchen.vscode-checkstyle/` as `checkstyle-x.xx-all.jar`. 
+  - If a built-in version is used, it will not be downloaded, and a built-in jar in `~/.vscode/extensions/shengchen.vscode-checkstyle-x.x.x/server/checkstyle/lib` is used instead.
+
+- If the version is not compatible with the configuration file, an error message box will pop up, prompting user to select another version or edit the configuration file. e.g. Use `https://github.com/checkstyle/checkstyle/raw/master/src/main/resources/google_checks.xml` as configuration, and choose an older version (7.x), this message will be shown.
+
+- Each time the `java.checkstyle.version` changed, a synchronization with checkstyle java server will be performed, just as what `Setting Checkstyle Configuration` do.
 
 ## Check Code with Checkstyle
 - Can manually check active document, a single file, or a batch of files in a folder:
