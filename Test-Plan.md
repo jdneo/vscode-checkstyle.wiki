@@ -40,11 +40,18 @@
 - After a version is selected, it will be ensured to exist on the disk, i.e. if the specifed version does not exist, it will be downloaded.
   - If a version is downloaded, it will be added to the list as `downloaded` in command `Checkstyle: Set the Checkstyle Version`.
   - Downloaded version is saved to `%APPDATA%/Code/User/globalStorage/shengchen.vscode-checkstyle/` as `checkstyle-x.xx-all.jar`. 
-  - If a built-in version is used, it will not be downloaded, and a built-in jar in `~/.vscode/extensions/shengchen.vscode-checkstyle-x.x.x/server/checkstyle/lib` is used instead.
+  - If a built-in version is used, it will not be downloaded, and a built-in jar in `~/.vscode/extensions/shengchen.vscode-checkstyle-x.x.x/server/` is used instead.
 
 - If the version is not compatible with the configuration file, an error message box will pop up, prompting user to select another version or edit the configuration file. e.g. Use `https://github.com/checkstyle/checkstyle/raw/master/src/main/resources/google_checks.xml` as configuration, and choose an older version (7.x), this message will be shown.
 
 - Each time the `java.checkstyle.version` changed, a synchronization with checkstyle java server will be performed, just as what `Setting Checkstyle Configuration` do.
+
+## Set Third Party Checkstyle Module
+
+* Can Set the thir party Checkstyle modules version by manually editing the workspace folder setting `java.checkstyle.modules`.
+
+* Download `sevntu.checkstyle` at https://repo1.maven.org/maven2/com/github/sevntu-checkstyle/sevntu-checks/1.35.0/sevntu-checks-1.35.0.jar, add it to `java.checkstyle.modules` setting, then add additional checks to checkstyle configuration file according to checks listed in [this link](https://github.com/checkstyle/checkstyle/blob/master/config/checkstyle_sevntu_checks.xml). You should see the checks come into effect as their name indicates.
+  * E.g., `SingleBreakOrContinueCheck` will check that only one `break` or `continue` statement exists in a for loop.
 
 ## Check Code with Checkstyle
 - Can manually check active document, a single file, or a batch of files in a folder:
@@ -95,6 +102,7 @@
 - `${workspaceFolder}` should be resolved correctly in:
   - `java.checkstyle.configuration`
   - `java.checkstyle.properties`
+  - `java.checkstyle.modules`
 
 ## Output Channel
 - The extension's output channel should show logs if any unexpected errors happen, for example, invalid Checkstyle configuration file is set.
